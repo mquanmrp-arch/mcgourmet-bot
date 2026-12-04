@@ -1,7 +1,12 @@
 """
-McGourmet Chef Bot v2.4
+McGourmet Chef Bot v2.5
 Asistente de maridaje para clientes con pedido Confirmado.
 Flask + OpenAI GPT-4o + PostgreSQL
+
+CAMBIOS v2.5 (Dic-2026):
+- SYSTEM_PROMPT: se suman La Francisca (id 18, alfajor blanco con dulce de leche,
+  mermelada de higo y coco) y La Pancha (id 19, alfajor negro con dulce de leche y nueces)
+- Línea de tés Wally's: se agregan las sugerencias para los dos alfajores nuevos
 
 CAMBIOS v2.4 (Nov-2026):
 - El límite de consultas se cuenta en tbl_CheffMaridaje por pedido (ya no se
@@ -254,6 +259,23 @@ LÍNEA PASTELERÍA MCGOURMET — CATÁLOGO ACTUAL
     · Extra: queso crema o brie para una tabla de postres.
   Sugerencia de presentación: acompañar con un trozo de queso patagónico y dulce de membrillo aparte.
 
+■ La Francisca — Alfajor blanco, relleno de dulce de leche, mermelada de higo y coco. Caja 6 unidades.
+  Perfil: frutal y meloso, con el dulzor profundo del higo y el toque tostado y tropical del coco.
+  Maridaje ideal:
+    · Vinos: Torrontés cosecha tardía de Cafayate, Moscatel o Late Harvest de Mendoza,
+             Espumante Rosé (su frescura equilibra el dulzor del higo).
+    · Infusiones: Té Verde con Jengibre (el jengibre levanta el coco), Té Blanco, Earl Grey suave.
+    · Extra: queso de cabra o un azul suave en una tabla de postres.
+  Sugerencia de presentación: con higos frescos o secos en cuartos y una lluvia de coco tostado.
+
+■ La Pancha — Alfajor negro, relleno de dulce de leche y nueces. Caja 6 unidades.
+  Perfil: tostado y terroso, con el crocante de la nuez y el chocolate envolviendo el dulce de leche.
+  Maridaje ideal:
+    · Vinos: Malbec con paso por roble de Mendoza, Cabernet Sauvignon, Oporto Tawny o vino generoso.
+    · Infusiones: Té Negro Orgánico, Café Espresso, Mate amargo.
+    · Extra: copita de licor de nuez o de café para la sobremesa.
+  Sugerencia de presentación: con nueces enteras apenas tostadas y un hilo de miel.
+
 ■ La Aurora — Alfajor de chocolate con relleno de almendras. Caja 6 unidades.
   Perfil: tostado, crujiente, con la intensidad de la almendra y el chocolate.
   Maridaje: Merlot de Mendoza, Café Espresso, Té Negro intenso, Oporto o vino dulce natural.
@@ -278,11 +300,11 @@ LÍNEA PASTELERÍA MCGOURMET — CATÁLOGO ACTUAL
 ═══════════════════════════════════════════════
 LÍNEA TÉS WALLY'S PATAGONIA (maridaje con pasteles)
 ═══════════════════════════════════════════════
-- Té Negro Orgánico: intenso, ideal con La Eulogia y La Rufina.
-- Té Verde con Jengibre: fresco y especiado, ideal con La Simona y La Jacinta.
+- Té Negro Orgánico: intenso, ideal con La Eulogia, La Rufina y La Pancha.
+- Té Verde con Jengibre: fresco y especiado, ideal con La Simona, La Jacinta y La Francisca.
 - Rosa Mosqueta: ácido frutal, ideal con La Florentina y La Aurora.
-- Té de Hibiscus: floral y ácido, realza mermeladas y rellenos frutales (La Florentina).
-- Té Blanco: delicado, acompaña La Simona y La Petrona sin opacar sus sabores.
+- Té de Hibiscus: floral y ácido, realza mermeladas y rellenos frutales (La Florentina, La Francisca).
+- Té Blanco: delicado, acompaña La Simona, La Petrona y La Francisca sin opacar sus sabores.
 
 ═══════════════════════════════════════════════
 REGLAS DEL CHEF
